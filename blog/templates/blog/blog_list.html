@@ -1,0 +1,71 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Blog - Cristian Traslaviña{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-dark-custom text-white">
+    <div class="container text-center">
+        <h1 class="display-3 display-font mb-3">Blog Musical</h1>
+        <p class="lead">Noticias, reseñas y experiencias de conciertos en Chile</p>
+    </div>
+</section>
+
+<section class="section-spacing">
+    <div class="container">
+        <div class="row g-4">
+            {% for post in posts %}
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow-sm h-100">
+                    {% if post.image %}
+                    <img src="{{ post.image.url }}" class="card-img-top" style="height: 250px; object-fit: cover;" alt="{{ post.title }}">
+                    {% endif %}
+                    <div class="card-body">
+                        <h5 class="card-title display-font">{{ post.title }}</h5>
+                        <p class="text-muted small mb-2">
+                            <i class="fas fa-calendar me-2"></i>{{ post.created|date:"d M Y" }}
+                            {% if post.band_artist %}
+                            <span class="ms-2"><i class="fas fa-music me-2"></i>{{ post.band_artist }}</span>
+                            {% endif %}
+                        </p>
+                        <p class="card-text">{{ post.excerpt }}</p>
+                        <a href="{% url 'blog:post_detail' post.slug %}" class="btn btn-outline-dark">Leer más</a>
+                    </div>
+                </div>
+            </div>
+            {% empty %}
+            <div class="col-12 text-center">
+                <p class="text-muted">No hay posts publicados.</p>
+            </div>
+            {% endfor %}
+        </div>
+        
+        {% if page_obj.has_other_pages %}
+        <nav aria-label="Navegación de páginas" class="mt-5">
+            <ul class="pagination justify-content-center">
+                {% if page_obj.has_previous %}
+                <li class="page-item">
+                    <a class="page-link" href="?page=1">Primera</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="?page={{ page_obj.previous_page_number }}">Anterior</a>
+                </li>
+                {% endif %}
+                
+                <li class="page-item active">
+                    <span class="page-link">Página {{ page_obj.number }} de {{ page_obj.paginator.num_pages }}</span>
+                </li>
+                
+                {% if page_obj.has_next %}
+                <li class="page-item">
+                    <a class="page-link" href="?page={{ page_obj.next_page_number }}">Siguiente</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="?page={{ page_obj.paginator.num_pages }}">Última</a>
+                </li>
+                {% endif %}
+            </ul>
+        </nav>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

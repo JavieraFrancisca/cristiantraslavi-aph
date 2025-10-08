@@ -1,0 +1,174 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Inicio - Cristian Traslaviña Fotógrafo{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section position-relative">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <div class="col-12 position-relative">
+                <img src="https://cdn.myportfolio.com/b4773e7f-8715-477d-9fd0-ce1df66ef399/0af798f6-ce5e-45b0-ab9c-60bb26ba2dce.jpg?h=8cebe058afacfb63e5dea16ca94bcf46" 
+                     class="img-fluid w-100" style="height: 85vh; object-fit: cover;" alt="Fotografía profesional">
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center" 
+                     style="background: rgba(0,0,0,0.4);">
+                    <div class="container text-white">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <h1 class="display-2 display-font mb-4">Cristian Traslaviña</h1>
+                                <p class="lead mb-4"> Fotógrafo documental en Concepción, Chile. Capturo la resistencia silenciosa en conciertos, retratos y escenas cotidianas, transitando entre escala de grises y el color. Mi trabajo busca contar historias auténticas, con una mirada honesta y sin artificios.</p>
+                                <a href="{% url 'galeria:portfolio' %}" class="btn btn-primary-custom btn-lg">Ver Portafolio</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trabajos Destacados - BLOQUE DINÁMICO 1 -->
+<section class="section-spacing bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-font mb-3">Trabajos Destacados</h2>
+                <p class="lead text-muted">Una selección de mis proyectos más recientes</p>
+            </div>
+        </div>
+        
+        <div id="featuredWorksCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#featuredWorksCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#featuredWorksCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#featuredWorksCarousel" data-bs-slide-to="2"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <img src="https://cdn.myportfolio.com/b4773e7f-8715-477d-9fd0-ce1df66ef399/942118ed-c40f-43ec-a929-c8f2edc65075_rw_1920.jpg?h=7cdad3c99247adb419e5314ea9d8bb65" 
+                                 class="img-fluid rounded shadow" alt="Proyecto Retratos">
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="p-4">
+                                <h3 class="display-font mb-3">Retratos Contemporáneos</h3>
+                                <p class="text-muted mb-3">Serie de retratos que exploran la personalidad y esencia de cada individuo a través de una narrativa visual única.</p>
+                                <span class="badge bg-dark text-white">Retratos</span>
+                                <span class="badge bg-secondary text-white">2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <img src="https://cdn.myportfolio.com/b4773e7f-8715-477d-9fd0-ce1df66ef399/00f806ef-09a2-4589-be5e-3eedf0d54e69_rw_1920.jpg?h=48ac83379c3422a5781d5d097fdb8e71" 
+                                 class="img-fluid rounded shadow" alt="Fotografía de Producto">
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="p-4">
+                                <h3 class="display-font mb-3">Fotografía de Producto</h3>
+                                <p class="text-muted mb-3">Trabajo comercial que resalta las características y calidad de productos para marcas reconocidas del mercado nacional.</p>
+                                <span class="badge bg-dark text-white">Producto</span>
+                                <span class="badge bg-secondary text-white">2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <img src="https://cdn.myportfolio.com/b4773e7f-8715-477d-9fd0-ce1df66ef399/9c5e9e96-3536-440c-b93e-0e1a889867e1_rw_1920.jpg?h=358f7bd5af447ec8e4c67d559c9733c8" 
+                                 class="img-fluid rounded shadow" alt="Proyecto Documental">
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="p-4">
+                                <h3 class="display-font mb-3">Documentales</h3>
+                                <p class="text-muted mb-3">Registro fotográfico de la vida urbana contemporánea, capturando momentos únicos en espacios cotidianos.</p>
+                                <span class="badge bg-dark text-white">Documentales</span>
+                                <span class="badge bg-secondary text-white">2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#featuredWorksCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#featuredWorksCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Acerca de - Resumen -->
+<section class="section-spacing">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <img src="https://cdn.myportfolio.com/b4773e7f-8715-477d-9fd0-ce1df66ef399/e984cc73-c58b-43c5-b6b8-daec99eb0dc9_rw_1920.JPG?h=e804b18dbc0dc62f1eb0dac507ba7ec3" 
+                     class="img-fluid rounded shadow" alt="Cristian Traslaviña">
+            </div>
+            <div class="col-lg-6">
+                <div class="ps-lg-5">
+                    <h2 class="display-font mb-4">Capturando momentos únicos</h2>
+                    <p class="lead text-muted mb-4">Con más de 8 años de experiencia en fotografía profesional, me especializo en crear imágenes que cuentan historias y conectan con las emociones del espectador.</p>
+                    <p class="mb-4">Mi trabajo abarca desde retratos íntimos hasta proyectos documentales complejos, siempre buscando la perfecta combinación entre técnica y narrativa visual.</p>
+                    <a href="{% url 'core:about' %}" class="btn btn-outline-dark">Conocer más</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Servicios -->
+<section class="section-spacing bg-dark-custom text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-font mb-3">Servicios</h2>
+                <p class="lead text-light">Ofrezco una amplia gama de servicios fotográficos profesionales</p>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4 text-center">
+                <div class="p-4">
+                    <i class="fas fa-user fs-1 text-accent mb-3"></i>
+                    <h4 class="display-font mb-3">Retratos</h4>
+                    <p class="text-light">Sesiones personalizadas que capturan la esencia y personalidad única de cada persona.</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="p-4">
+                    <i class="fas fa-box fs-1 text-accent mb-3"></i>
+                    <h4 class="display-font mb-3">Producto</h4>
+                    <p class="text-light">Fotografía comercial que destaca las características y calidad de productos y marcas.</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="p-4">
+                    <i class="fas fa-camera fs-1 text-accent mb-3"></i>
+                    <h4 class="display-font mb-3">Fotografía Documental</h4>
+                    <p class="text-light">Proyectos que narran historias reales a través de la fotografía documental.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12 text-center">
+                <a href="{% url 'core:contact' %}" class="btn btn-primary-custom btn-lg">Solicitar Cotización</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

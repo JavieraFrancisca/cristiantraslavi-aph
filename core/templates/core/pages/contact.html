@@ -1,0 +1,286 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Contacto - Cristian Traslaviña Fotógrafo{% endblock %}
+
+{% block content %}
+<!-- Banner Section -->
+<section class="py-5 bg-accent-gold text-dark">
+    <div class="container text-center">
+        <h1 class="display-3 display-font mb-3">Contacto</h1>
+        <p class="lead">¿Tienes un proyecto en mente? Hablemos y hagámoslo realidad</p>
+    </div>
+</section>
+
+<!-- Formulario de Contacto -->
+<section class="section-spacing">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-5">
+                        <h2 class="display-font text-center mb-4">Solicitar Cotización</h2>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="nombre" class="form-label">Nombre Completo *</label>
+                                    <input type="text" class="form-control" id="nombre" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="telefono" class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" id="telefono">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="empresa" class="form-label">Empresa/Organización</label>
+                                    <input type="text" class="form-control" id="empresa">
+                                </div>
+                                <div class="col-12">
+                                    <label for="servicio" class="form-label">Tipo de Servicio *</label>
+                                    <select class="form-select" id="servicio" required>
+                                        <option value="">Selecciona un servicio</option>
+                                        <option value="retratos">Retratos Corporativos</option>
+                                        <option value="producto">Fotografía de Producto</option>
+                                        <option value="documentales">Proyecto Documental</option>
+                                        <option value="artisticos">Proyecto Artístico</option>
+                                        <option value="otro">Otro (especificar en mensaje)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="presupuesto" class="form-label">Presupuesto Estimado</label>
+                                    <select class="form-select" id="presupuesto">
+                                        <option value="">Selecciona un rango</option>
+                                        <option value="bajo">$500.000 - $1.000.000</option>
+                                        <option value="medio">$1.000.000 - $2.500.000</option>
+                                        <option value="alto">$2.500.000 - $5.000.000</option>
+                                        <option value="premium">Más de $5.000.000</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="fecha" class="form-label">Fecha Tentativa</label>
+                                    <input type="date" class="form-control" id="fecha">
+                                </div>
+                                <div class="col-12">
+                                    <label for="mensaje" class="form-label">Mensaje *</label>
+                                    <textarea class="form-control" id="mensaje" rows="5" 
+                                              placeholder="Describe tu proyecto, objetivos, locación preferida y cualquier detalle importante..." required></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary-custom btn-lg">
+                                        <i class="fas fa-paper-plane me-2"></i>Enviar Solicitud
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Información de Contacto -->
+<section class="section-spacing bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-font mb-3">Información de Contacto</h2>
+                <p class="lead text-muted">Múltiples formas de conectar conmigo</p>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-lg-4 text-center">
+                <div class="p-4">
+                    <i class="fas fa-envelope fs-1 text-accent mb-3"></i>
+                    <h4 class="display-font mb-3">Email</h4>
+                    <p class="text-muted mb-2">Para consultas generales y cotizaciones</p>
+                    <a href="mailto:contacto@cristiantraslavina.com" class="text-dark fw-bold">
+                        contacto@cristiantraslavina.com
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center">
+                <div class="p-4">
+                    <i class="fas fa-phone fs-1 text-accent mb-3"></i>
+                    <h4 class="display-font mb-3">Teléfono</h4>
+                    <p class="text-muted mb-2">WhatsApp disponible</p>
+                    <a href="tel:+56912345678" class="text-dark fw-bold">
+                        +56 9 1234 5678
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center">
+                <div class="p-4">
+                    <i class="fas fa-map-marker-alt fs-1 text-accent mb-3"></i>
+                    <h4 class="display-font mb-3">Ubicación</h4>
+                    <p class="text-muted mb-2">Atiendo proyectos en</p>
+                    <span class="text-dark fw-bold">
+                        Santiago y regiones
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Proceso y Tarifas -->
+<section class="section-spacing">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2 class="display-font mb-4">Cómo Trabajamos</h2>
+                <div class="mb-4">
+                    <h5 class="display-font mb-2">1. Consulta Inicial</h5>
+                    <p class="text-muted">Conversación sin costo para entender tu proyecto y necesidades específicas.</p>
+                </div>
+                <div class="mb-4">
+                    <h5 class="display-font mb-2">2. Propuesta Personalizada</h5>
+                    <p class="text-muted">Envío cotización detallada con cronograma, entregables y condiciones.</p>
+                </div>
+                <div class="mb-4">
+                    <h5 class="display-font mb-2">3. Contrato y Adelanto</h5>
+                    <p class="text-muted">Firmamos acuerdo y se solicita 50% de adelanto para reservar fechas.</p>
+                </div>
+                <div class="mb-4">
+                    <h5 class="display-font mb-2">4. Ejecución</h5>
+                    <p class="text-muted">Realización del proyecto según lo planificado y entrega final.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <h2 class="display-font mb-4">Información de Tarifas</h2>
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <strong>Retratos Corporativos:</strong>
+                                <br><span class="text-muted">Desde $200.000 por sesión</span>
+                            </li>
+                            <li class="mb-3">
+                                <strong>Fotografía de Producto:</strong>
+                                <br><span class="text-muted">Desde $150.000 por sesión</span>
+                            </li>
+                            <li class="mb-3">
+                                <strong>Proyectos Documentales:</strong>
+                                <br><span class="text-muted">Cotización según proyecto</span>
+                            </li>
+                            <li class="mb-3">
+                                <strong>Trabajos Artísticos:</strong>
+                                <br><span class="text-muted">Cotización personalizada</span>
+                            </li>
+                        </ul>
+                        <hr>
+                        <small class="text-muted">
+                            * Las tarifas incluyen post-producción básica.
+                            <br>* Viajes fuera de Santiago tienen costo adicional.
+                            <br>* Sesiones de fin de semana +20%
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-spacing bg-dark-custom text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-font mb-3">Preguntas Frecuentes</h2>
+                <p class="lead text-light">Respuestas a las consultas más comunes</p>
+            </div>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item bg-transparent border-light">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-transparent text-white border-0" type="button" 
+                                    data-bs-toggle="collapse" data-bs-target="#faq1">
+                                ¿Cuánto tiempo demora la entrega de las fotografías?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-light">
+                                El tiempo de entrega varía según el proyecto. Para sesiones simples: 7-10 días hábiles. 
+                                Para proyectos complejos con edición avanzada: 15-20 días hábiles.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item bg-transparent border-light">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-transparent text-white border-0" type="button" 
+                                    data-bs-toggle="collapse" data-bs-target="#faq2">
+                                ¿Qué incluye la post-producción básica?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-light">
+                                Incluye selección de mejores tomas, corrección de color, ajustes de exposición, 
+                                retoque básico de imperfecciones y entrega en alta resolución.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item bg-transparent border-light">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-transparent text-white border-0" type="button" 
+                                    data-bs-toggle="collapse" data-bs-target="#faq3">
+                                ¿Trabajas fuera de Santiago?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-light">
+                                Sí, atiendo proyectos en todo Chile. Los viajes fuera de Santiago incluyen 
+                                gastos de traslado y alojamiento según la distancia y duración del proyecto.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    // Simulación de envío (en producción conectarías con backend)
+    const submitBtn = this.querySelector('button[type="submit"]');
+    const originalText = submitBtn.innerHTML;
+    
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Enviando...';
+    
+    setTimeout(() => {
+        alert('¡Gracias por tu mensaje! Te contactaré dentro de las próximas 24 horas.');
+        this.reset();
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalText;
+    }, 2000);
+});
+</script>
+
+<style>
+.text-accent {
+    color: var(--accent-gold);
+}
+
+.bg-accent-gold {
+    background-color: var(--accent-gold);
+}
+
+.accordion-button:focus {
+    border-color: var(--accent-gold);
+    box-shadow: 0 0 0 0.25rem rgba(201, 169, 110, 0.25);
+}
+</style>
+{% endblock %}
